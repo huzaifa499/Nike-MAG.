@@ -1,0 +1,41 @@
+/*=============== GOOGLE FONTS ===============*/
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Syne:wght@400..800&display=swap');
+
+/*=============== VARIABLES CSS ===============*/
+:root{
+   --header-height: 3.5rem;
+
+   /*========== Colors ==========*/
+   /*Color mode HSL(hue, saturation, lightness)*/
+   --blue-color: hsl(222, 50%, 45%);
+   --pink-color: hsl(311, 90%, 40%);
+   --purple-color: hsl(290, 80%, 32%);
+   --purple-color-light: hsl(290, 100%, 90%);
+   --purple-color-dark: hsl(277, 98%, 17%);
+   --white-color: hsl(290, 100%, 100%);
+   --linear-gradient-1: linear-gradient(180deg, hsl(290, 65%, 56%) 0%, hsl(290, 80%, 29%) 100%);
+   --linear-gradient-2: linear-gradient(90deg, hsl(290, 65%, 56%) 0%, hsl(290, 80%, 29%) 100%);
+   --linear-gradient-3: linear-gradient(270deg, hsl(290, 65%, 56%) 0%, hsl(290, 80%, 29%) 100%);
+
+   /*========== Font and typography ==========*/
+   /*.5rem = 8px | 1rem = 16px ...*/
+   --body-font: "Montserrat", sans-serif;
+   --second-font: "Syne", sans-serif;
+
+   --biggest-font-size: 2.5rem;
+   --h2-font-size: 1.25rem;
+   --normal-font-size: .938rem;
+   --small-font-size: .813rem;
+   --smaller-font-size: .75rem;
+}
+
+/*========== Responsive typography ==========*/
+:root{
+   @media (width >= 1150px){
+      --biggest-font-size: 4rem;
+      --h2-font-size: 1.5rem;
+      --normal-font-size: 1rem;
+      --small-font-size: .875rem;
+      --smaller-font-size: .813rem;
+   }
+}
